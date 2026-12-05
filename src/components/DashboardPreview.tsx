@@ -45,7 +45,7 @@ export function DashboardPreview() {
           maskImage: "linear-gradient(to bottom, black 40%, transparent 100%)",
         }}
       />
-      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(37,99,235,0.10),transparent_45%)]" />
+      <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(245,158,11,0.12),transparent_45%)]" />
 
       <div className="relative flex items-center justify-between gap-3">
         <div>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Bensi Labs">
+  <defs>
+    <linearGradient id="brand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#brand)" d="M18 10h42c16 0 29 10 29 24 0 9-5 16-13 20 11 3 18 12 18 23 0 16-14 27-32 27H18V10zm22 16v18h18c6 0 11-3 11-9s-5-9-11-9H40zm0 32v20h22c8 0 14-4 14-10s-6-10-14-10H40z"/>
+</svg>

@@ -48,7 +48,7 @@ export function ServiceTemplate({ data }: { data: ServiceData }) {
           bottom: -40,
           width: 520,
           height: 520,
-          background: "radial-gradient(circle, rgba(124,58,237,0.16), transparent 68%)",
+          background: "radial-gradient(circle, rgba(234,88,12,0.16), transparent 68%)",
           pointerEvents: "none",
         }}
       />
@@ -85,7 +85,7 @@ export function ServiceTemplate({ data }: { data: ServiceData }) {
           fontSize: 16,
           letterSpacing: "0.22em",
           textTransform: "uppercase",
-          color: "#2563EB",
+          color: "#F59E0B",
         }}
       >
         Services
@@ -119,7 +119,7 @@ export function ServiceTemplate({ data }: { data: ServiceData }) {
       </p>
 
       <div style={{ position: "relative", marginTop: "auto" }}>
-        <div style={{ height: 1, width: 96, background: "linear-gradient(90deg, #2563EB, #7C3AED)" }} />
+        <div style={{ height: 1, width: 96, background: "linear-gradient(90deg, #F59E0B, #EA580C)" }} />
         <p
           style={{
             margin: "28px 0 0",
@@ -146,7 +146,7 @@ export function ServiceTemplate({ data }: { data: ServiceData }) {
               margin: 0,
               fontSize: 20,
               fontWeight: 600,
-              color: "#2563EB",
+              color: "#F59E0B",
               letterSpacing: "0.04em",
             }}
           >

@@ -39,12 +39,12 @@ export function Hero() {
       className="relative flex min-h-dvh items-start overflow-x-clip pt-24 pb-16 md:items-center md:pt-28 md:pb-24"
     >
       <motion.div style={{ y: glowY }} className="pointer-events-none absolute inset-0 will-change-transform">
-        <div className="absolute inset-x-0 top-0 h-64 bg-[radial-gradient(circle_at_top,rgba(37,99,235,0.07),transparent_70%)]" />
-        <div className="absolute right-0 bottom-0 h-96 w-96 translate-x-1/4 translate-y-1/4 rounded-full bg-secondary/4 blur-3xl" />
+        <div className="absolute inset-x-0 top-0 h-64 bg-[radial-gradient(circle_at_top,rgba(245,158,11,0.10),transparent_70%)]" />
+        <div className="absolute right-0 bottom-0 h-96 w-96 translate-x-1/4 translate-y-1/4 rounded-full bg-secondary/10 blur-3xl" />
       </motion.div>
 
       <div className="container relative z-10">
-        <div className="grid items-center gap-10 lg:grid-cols-[1.1fr_0.9fr] lg:gap-16">
+        <div className="grid items-center gap-10 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
           <motion.div
             variants={container}
             initial="hidden"
@@ -92,11 +92,11 @@ export function Hero() {
               transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
               className="mt-8 flex flex-wrap gap-3"
             >
-              <MagneticButton href="#projects" variant="primary">
-                Ver projetos
-              </MagneticButton>
-              <MagneticButton href="/briefing" variant="secondary">
+              <MagneticButton href="/briefing" variant="primary">
                 Começar um projeto
+              </MagneticButton>
+              <MagneticButton href="#projects" variant="secondary">
+                Ver projetos
               </MagneticButton>
             </motion.div>
 

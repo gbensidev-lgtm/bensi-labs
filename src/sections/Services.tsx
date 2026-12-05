@@ -50,7 +50,7 @@ export function Services() {
                 className={cn(
                   "rounded-[var(--radius-card)] border border-border/80 bg-surface/70 p-6",
                   "transition-[border-color,box-shadow,transform] duration-300 ease-out",
-                  "hover:-translate-y-0.5 hover:border-primary/30 hover:shadow-[0_18px_50px_rgba(37,99,235,0.10)]",
+                  "hover:-translate-y-0.5 hover:border-primary/30 hover:shadow-[0_18px_50px_rgba(245,158,11,0.12)]",
                 )}
               >
                 <div className="mb-5 inline-flex size-11 items-center justify-center rounded-[var(--radius-button)] border border-primary/25 bg-primary/10 text-primary">

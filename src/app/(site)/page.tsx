@@ -14,10 +14,10 @@ export default function Home() {
       <Hero />
       <About />
       <Services />
+      <Stack />
       <SelectedWork />
       <Process />
       <BuildingWithAI />
-      <Stack />
       <Contact />
       <Footer />
     </>

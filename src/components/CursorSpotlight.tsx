@@ -43,7 +43,7 @@ export function CursorSpotlight() {
       className="pointer-events-none fixed inset-0 z-0 hidden md:block"
       style={{
         background:
-          "radial-gradient(600px circle at var(--spotlight-x, 50%) var(--spotlight-y, 50%), rgba(37,99,235,0.07), transparent 45%)",
+          "radial-gradient(600px circle at var(--spotlight-x, 50%) var(--spotlight-y, 50%), rgba(245,158,11,0.08), transparent 45%)",
       }}
     />
   );

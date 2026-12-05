@@ -1,31 +1,37 @@
-BENSI LABS — BRAND KIT
+BENSI LABS — BRAND KIT v3
 
 Primary name: BENSI LABS
-Positioning: AI Product Engineer / AI & Automation / Software Development
+Positioning: AI Product Engineer · Software · Automation
+Studio: AI Product Studio / Technology Lab
 
 Visual direction:
-- Dark, premium, futuristic technology aesthetic
+- Dark, premium technology aesthetic
 - Primary background: near-black
-- Primary text: white
-- Accent: electric blue to indigo gradient
-- Typography reference: Space Grotesk
+- Primary text: white / off-white
+- Accent: amber to orange gradient
+- Typography reference: Space Grotesk + JetBrains Mono
 
 Core colors:
-- Electric Blue: #2563EB
-- Indigo: #7C3AED
+- Amber Primary: #F59E0B
+- Orange Deep: #EA580C
+- Amber Accent: #FBBF24
 - Near Black: #0F1115
 - Graphite: #1C1F26
-- White: #EDEDED
+- Border: #2A2F38
+- Text: #EDEDED
+- Muted: #9CA3AF
 
-Files:
-01_bensi_labs_logo.png — primary logo on dark background
-02_bensi_labs_icon.png — icon/monogram on dark background
-03_bensi_labs_brand_board.png — visual identity reference board
-04_bensi_labs_icon_transparent.png — transparent icon for web/favicon/UI
-05_bensi_labs_logo_transparent.png — transparent logo for web use
+Logo system (v3):
+- Production mark: geometric monogram B (concepts/01-monogram-b)
+- Alternatives explored: abstract hex (02), typographic wordmark (03)
+- logo-icon.svg / .webp / .png — primary mark
+- logo-icon-white.svg / logo-icon-black.svg — mono variants
+- logo-horizontal.svg / logo.webp — mark + wordmark
+- favicon.svg / favicon.png / apple-touch-icon.png
+- logo-icon-email.png — Gmail signature
 
 Recommended web usage:
 - Use the transparent icon for favicon, navbar mark and cards.
-- Use the transparent full logo for hero/footer where appropriate.
 - Keep generous clear space around the mark.
-- Prefer the dark version on light backgrounds only when contrast remains strong.
+- Prefer amber/orange accents on near-black surfaces.
+- Do not use the retired blue/indigo Brand Kit v2 on new surfaces.

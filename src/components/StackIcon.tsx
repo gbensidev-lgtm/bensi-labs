@@ -55,12 +55,12 @@ function ConceptMark({
       <svg viewBox="0 0 24 24" className={className} aria-hidden="true" fill="none">
         <path
           d="M12 3.5c-2.4 0-4.5 1.7-5.1 4.1A4.2 4.2 0 0 0 4 11.7c0 2.3 1.8 4.2 4.1 4.3h7.8A4.1 4.1 0 0 0 20 11.9c0-2-1.4-3.7-3.3-4.1A5 5 0 0 0 12 3.5Z"
-          stroke="#7C3AED"
+          stroke="#F59E0B"
           strokeWidth="1.6"
         />
         <path
           d="M9 16.5v1.2c0 1.5 1.3 2.8 3 2.8s3-1.3 3-2.8v-1.2"
-          stroke="#7C3AED"
+          stroke="#F59E0B"
           strokeWidth="1.6"
           strokeLinecap="round"
         />
@@ -72,13 +72,13 @@ function ConceptMark({
     <svg viewBox="0 0 24 24" className={className} aria-hidden="true" fill="none">
       <path
         d="M4.5 8.5 12 4l7.5 4.5v7L12 20l-7.5-4.5v-7Z"
-        stroke="#2563EB"
+        stroke="#EA580C"
         strokeWidth="1.6"
         strokeLinejoin="round"
       />
       <path
         d="M12 12 4.8 7.8M12 12l7.2-4.2M12 12v8"
-        stroke="#2563EB"
+        stroke="#EA580C"
         strokeWidth="1.6"
         strokeLinecap="round"
       />

@@ -66,8 +66,8 @@ function OrbitalRings({ animate }: { animate: boolean }) {
       <mesh ref={outerRef} rotation={[Math.PI / 2.15, 0.18, 0]}>
         <torusGeometry args={[1.72, 0.008, 16, 160]} />
         <meshStandardMaterial
-          color="#2563EB"
-          emissive="#2563EB"
+          color="#F59E0B"
+          emissive="#F59E0B"
           emissiveIntensity={0.35}
           metalness={0.85}
           roughness={0.22}
@@ -78,8 +78,8 @@ function OrbitalRings({ animate }: { animate: boolean }) {
       <mesh ref={midRef} rotation={[0.55, 0.9, 0.2]}>
         <torusGeometry args={[1.42, 0.006, 16, 140]} />
         <meshStandardMaterial
-          color="#7C3AED"
-          emissive="#7C3AED"
+          color="#EA580C"
+          emissive="#EA580C"
           emissiveIntensity={0.28}
           metalness={0.85}
           roughness={0.22}

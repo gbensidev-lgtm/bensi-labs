@@ -48,7 +48,7 @@ Aberto: quando (e se) GitHub/LinkedIn voltam ao contato; e-mail e GitHub da marc
 - Nome da pessoa: Gustavo Bensi. Nome do laboratório: Bensi Labs. Gustavo é o fundador; a Labs é o estúdio.
 - Voz: profissional, confiante, clara, humana, objetiva. Tecnológica sem exagero. Evitar buzzwords de agência.
 - Headline: “Transformamos ideias em produtos digitais.” Label: AI Product Engineer · Software · Automation.
-- Identidade visual (Brand Kit v2) é incumbente: monograma B, Electric Blue `#2563EB`, Indigo `#7C3AED`, near-black `#0F1115`. Não alterar o desenho do logo.
+- Identidade visual (Brand Kit v3): monograma B geométrico, Amber `#F59E0B`, Orange Deep `#EA580C`, near-black `#0F1115`.
 - Contato principal: WhatsApp.
 
 ## Evidence on Hand

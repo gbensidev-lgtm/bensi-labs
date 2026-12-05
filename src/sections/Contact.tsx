@@ -18,7 +18,7 @@ export function Contact() {
           viewport={viewportOnce}
           variants={fadeUp}
           transition={{ duration: 0.6, ease: easeOut }}
-          className="overflow-hidden rounded-[calc(var(--radius-card)+10px)] border border-border/80 bg-[linear-gradient(135deg,rgba(37,99,235,0.12),rgba(124,58,237,0.07))]"
+          className="overflow-hidden rounded-[calc(var(--radius-card)+10px)] border border-border/80 bg-[linear-gradient(135deg,rgba(245,158,11,0.14),rgba(234,88,12,0.08))]"
         >
           <div className="grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
             <div className="border-b border-border/60 p-8 md:p-10 lg:border-r lg:border-b-0 lg:p-12">

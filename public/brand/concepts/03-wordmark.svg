@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" role="img" aria-label="Bensi Labs">
+  <defs>
+    <linearGradient id="brand" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+  <text x="20" y="72" font-family="Arial Black, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="4" fill="#0F1115">BENSI</text>
+  <text x="250" y="72" font-family="Arial Black, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="4" fill="url(#brand)">LABS</text>
+  <rect x="20" y="88" width="120" height="6" rx="3" fill="url(#brand)"/>
+</svg>

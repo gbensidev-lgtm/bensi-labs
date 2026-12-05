@@ -186,14 +186,15 @@ Fora da home, os hashes da navbar apontam para `/#secao`.
 
 ---
 
-## 6. Identidade visual (Brand Kit v2)
+## 6. Identidade visual (Brand Kit v3)
 
-Incumbente. Não redesenhar.
+Incumbente. Não redesenhar sem novo briefing de marca.
 
 | Token | Cor |
 |---|---|
-| primary | `#2563EB` |
-| secondary / accent | `#7C3AED` |
+| primary | `#F59E0B` |
+| secondary | `#EA580C` |
+| accent | `#FBBF24` |
 | background | `#0F1115` |
 | surface | `#1C1F26` |
 | border | `#2A2F38` |
@@ -201,8 +202,8 @@ Incumbente. Não redesenhar.
 | muted | `#9CA3AF` |
 
 Tipografia: Space Grotesk + JetBrains Mono.  
-Logo: `public/brand/logo-icon.webp`. Não usar `public/brand/favicon.svg` (kit v1).  
-Hero 3D aprovado: anéis + B + poeira + grid; sem esfera/cristal. Câmera `z: 6.2`, fov 32.
+Logo: monograma B geométrico em `public/brand/logo-icon.webp` (+ SVG white/black/horizontal/vertical).  
+Hero da home: retrato + pills de stack + glow âmbar (não o Hero 3D legado).
 
 ---
 
@@ -299,6 +300,11 @@ Supabase: projeto **Bensi Labs**, ref `kpwqezyyacshrubamskp`, CLI já linkado (`
 ### 6 set 2026
 - Na Vercel havia dois projetos no mesmo repo `gbensidev-lgtm/bensi-labs`: `portfolio` (sem produção) e `bensi-labs` (https://bensi-labs.vercel.app)
 - Gustavo apagou o card `portfolio`. Produção oficial: projeto Vercel `bensi-labs`
+
+### 5 dez 2026
+- Brand Kit v3: monograma B + paleta âmbar/laranja (`#F59E0B` / `#EA580C`)
+- Home redesenhada no ritmo do modelo (retrato, pills de stack, seções alinhadas); sem métricas inventadas
+- Retrato novo em `public/about/gustavo-bensi.webp`
 
 ---
 

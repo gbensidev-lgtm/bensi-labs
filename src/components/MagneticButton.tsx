@@ -25,9 +25,9 @@ type MagneticButtonProps = GlowButtonAsLink | GlowButtonAsButton;
 
 const variants = {
   primary:
-    "border border-primary/70 bg-primary text-white shadow-[0_8px_28px_rgba(37,99,235,0.32)] hover:border-primary hover:shadow-[0_12px_36px_rgba(37,99,235,0.42),0_8px_28px_rgba(124,58,237,0.18)]",
+    "border border-primary/70 bg-primary text-[#0F1115] shadow-[0_8px_28px_rgba(245,158,11,0.32)] hover:border-primary hover:shadow-[0_12px_36px_rgba(245,158,11,0.42),0_8px_28px_rgba(234,88,12,0.18)]",
   secondary:
-    "border border-border bg-surface text-foreground shadow-[0_8px_24px_rgba(15,17,21,0.35)] hover:border-primary/40 hover:shadow-[0_10px_28px_rgba(37,99,235,0.16)]",
+    "border border-border bg-surface text-foreground shadow-[0_8px_24px_rgba(15,17,21,0.35)] hover:border-primary/40 hover:shadow-[0_10px_28px_rgba(245,158,11,0.16)]",
 };
 
 export function MagneticButton({

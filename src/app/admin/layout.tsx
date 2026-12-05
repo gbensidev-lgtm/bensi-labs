@@ -20,7 +20,7 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
         dangerouslySetInnerHTML={{
           __html: `<!--
 THESIS: Studio is an internal instrument, not a second marketing site — a dark workshop for operating the lab, refusing SaaS chrome and public-site storytelling.
-OWN-WORLD: Near-black field, graphite rails, 1px technical lines, Electric Blue only on the live control. Space Grotesk + JetBrains Mono from the brand kit.
+OWN-WORLD: Near-black field, graphite rails, 1px technical lines, Amber only on the live control. Space Grotesk + JetBrains Mono from the brand kit.
 STORY: The founder signs in, sees the work, makes a Project Case, exports a post.
 FIRST VIEWPORT: Login is a centered mark and two fields on near-black. Dashboard is a left rail, three counts, recent projects, and actions.
 FORM: Operate / established Bensi Labs world / code-led / inherit-bensi-labs

@@ -28,7 +28,7 @@ export default function OpenGraphImage() {
             fontSize: 28,
             letterSpacing: "0.22em",
             textTransform: "uppercase",
-            color: "#2563EB",
+            color: "#F59E0B",
           }}
         >
           Bensi Labs

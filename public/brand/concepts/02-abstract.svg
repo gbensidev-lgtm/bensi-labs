@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" role="img" aria-label="Bensi Labs abstract">
+  <defs>
+    <linearGradient id="brand" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#EA580C"/>
+    </linearGradient>
+  </defs>
+  <path fill="url(#brand)" d="M50 8 88 30v40L50 92 12 70V30L50 8zm0 14L24 36v28l26 15 26-15V36L50 22z"/>
+  <circle cx="50" cy="50" r="12" fill="url(#brand)"/>
+  <circle cx="50" cy="50" r="6" fill="#0F1115"/>
+</svg>

@@ -43,7 +43,7 @@ function Corner({ style }: { style: React.CSSProperties }) {
         position: "absolute",
         width: 18,
         height: 18,
-        borderColor: "#2563EB",
+        borderColor: "#F59E0B",
         ...style,
       }}
     />
@@ -64,7 +64,7 @@ export function ProjectCaseTemplate({ data }: { data: ProjectCaseData }) {
           right: -80,
           width: 420,
           height: 420,
-          background: "radial-gradient(circle, rgba(37,99,235,0.18), transparent 68%)",
+          background: "radial-gradient(circle, rgba(245,158,11,0.18), transparent 68%)",
           pointerEvents: "none",
         }}
       />
@@ -103,7 +103,7 @@ export function ProjectCaseTemplate({ data }: { data: ProjectCaseData }) {
           fontSize: 16,
           letterSpacing: "0.22em",
           textTransform: "uppercase",
-          color: "#2563EB",
+          color: "#F59E0B",
         }}
       >
         Project / {data.caseNumber}
@@ -147,10 +147,10 @@ export function ProjectCaseTemplate({ data }: { data: ProjectCaseData }) {
           overflow: "hidden",
         }}
       >
-        <Corner style={{ top: 10, left: 10, borderTop: "2px solid #2563EB", borderLeft: "2px solid #2563EB" }} />
-        <Corner style={{ top: 10, right: 10, borderTop: "2px solid #2563EB", borderRight: "2px solid #2563EB" }} />
-        <Corner style={{ bottom: 10, left: 10, borderBottom: "2px solid #2563EB", borderLeft: "2px solid #2563EB" }} />
-        <Corner style={{ bottom: 10, right: 10, borderBottom: "2px solid #2563EB", borderRight: "2px solid #2563EB" }} />
+        <Corner style={{ top: 10, left: 10, borderTop: "2px solid #F59E0B", borderLeft: "2px solid #F59E0B" }} />
+        <Corner style={{ top: 10, right: 10, borderTop: "2px solid #F59E0B", borderRight: "2px solid #F59E0B" }} />
+        <Corner style={{ bottom: 10, left: 10, borderBottom: "2px solid #F59E0B", borderLeft: "2px solid #F59E0B" }} />
+        <Corner style={{ bottom: 10, right: 10, borderBottom: "2px solid #F59E0B", borderRight: "2px solid #F59E0B" }} />
         {data.screenshotUrl ? (
           // eslint-disable-next-line @next/next/no-img-element
           <img
@@ -219,7 +219,7 @@ export function ProjectCaseTemplate({ data }: { data: ProjectCaseData }) {
             margin: 0,
             fontSize: 20,
             fontWeight: 600,
-            color: "#2563EB",
+            color: "#F59E0B",
             letterSpacing: "0.04em",
           }}
         >

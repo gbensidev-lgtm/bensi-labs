@@ -27,7 +27,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
   const className = cn(
     "group flex h-full flex-col overflow-hidden rounded-[var(--radius-card)] border border-border/80 bg-surface/70",
     "transition-[border-color,box-shadow,transform] duration-300 ease-out",
-    "hover:-translate-y-1 hover:border-primary/30 hover:shadow-[0_22px_60px_rgba(37,99,235,0.12)]",
+    "hover:-translate-y-1 hover:border-primary/30 hover:shadow-[0_22px_60px_rgba(245,158,11,0.14)]",
   );
 
   const cover = (

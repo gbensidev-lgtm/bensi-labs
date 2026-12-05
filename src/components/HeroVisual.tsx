@@ -71,7 +71,7 @@ export function HeroVisual() {
           <HeroScene3D mouse={mouseRef} animate={pointerEnabled} />
         ) : (
           <>
-            <div className="pointer-events-none absolute inset-0 rounded-full bg-[radial-gradient(circle_at_center,rgba(37,99,235,0.14),transparent_65%)]" />
+            <div className="pointer-events-none absolute inset-0 rounded-full bg-[radial-gradient(circle_at_center,rgba(245,158,11,0.16),transparent_65%)]" />
             <div className="relative z-10 flex h-full items-center justify-center">
               <Image
                 src="/brand/logo-icon.webp"
@@ -88,7 +88,7 @@ export function HeroVisual() {
       </div>
 
       {show3D && (
-        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(37,99,235,0.08),transparent_62%)]" />
+        <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_center,rgba(245,158,11,0.1),transparent_62%)]" />
       )}
 
       <div className="pointer-events-none absolute inset-x-8 top-1/2 h-px -translate-y-1/2 bg-gradient-to-r from-transparent via-primary/25 to-transparent" />

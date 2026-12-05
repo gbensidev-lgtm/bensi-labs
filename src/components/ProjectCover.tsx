@@ -103,7 +103,7 @@ export function ProjectCover({
                 backgroundSize: "28px 28px",
               }}
             />
-            <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(37,99,235,0.12),transparent_55%)]" />
+            <div className="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(245,158,11,0.14),transparent_55%)]" />
             <div className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-background/80 to-transparent" />
             <div className="absolute inset-0 flex flex-col justify-between p-5 md:p-6">
               <span className="font-mono text-xs tracking-[0.2em] text-muted">

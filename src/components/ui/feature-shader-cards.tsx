@@ -28,7 +28,7 @@ const brandShaders: ShaderConfig[] = [
     swirlIterations: 8,
     shape: "checks",
     shapeScale: 0.08,
-    colors: ["#0F1115", "#2563EB", "#1C1F26", "#7C3AED"],
+    colors: ["#0F1115", "#F59E0B", "#1C1F26", "#EA580C"],
   },
   {
     proportion: 0.4,
@@ -38,7 +38,7 @@ const brandShaders: ShaderConfig[] = [
     swirlIterations: 10,
     shape: "stripes",
     shapeScale: 0.1,
-    colors: ["#1C1F26", "#7C3AED", "#0F1115", "#2563EB"],
+    colors: ["#1C1F26", "#EA580C", "#0F1115", "#F59E0B"],
   },
   {
     proportion: 0.36,
@@ -48,7 +48,7 @@ const brandShaders: ShaderConfig[] = [
     swirlIterations: 9,
     shape: "edge",
     shapeScale: 0.09,
-    colors: ["#0F1115", "#2563EB", "#7C3AED", "#1C1F26"],
+    colors: ["#0F1115", "#F59E0B", "#EA580C", "#1C1F26"],
   },
   {
     proportion: 0.44,
@@ -58,7 +58,7 @@ const brandShaders: ShaderConfig[] = [
     swirlIterations: 12,
     shape: "checks",
     shapeScale: 0.11,
-    colors: ["#1C1F26", "#2563EB", "#0F1115", "#7C3AED"],
+    colors: ["#1C1F26", "#F59E0B", "#0F1115", "#EA580C"],
   },
   {
     proportion: 0.38,
@@ -68,7 +68,7 @@ const brandShaders: ShaderConfig[] = [
     swirlIterations: 10,
     shape: "stripes",
     shapeScale: 0.09,
-    colors: ["#0F1115", "#7C3AED", "#1C1F26", "#2563EB"],
+    colors: ["#0F1115", "#EA580C", "#1C1F26", "#F59E0B"],
   },
 ];
 
@@ -114,7 +114,7 @@ export function ShaderCard({ index, children, className }: ShaderCardProps) {
       className={cn(
         "group relative overflow-hidden rounded-[var(--radius-card)] border border-border bg-surface/80",
         "transition-[border-color,box-shadow] duration-300 ease-out",
-        "hover:border-primary/30 hover:shadow-[0_18px_60px_rgba(37,99,235,0.12)]",
+        "hover:border-primary/30 hover:shadow-[0_18px_60px_rgba(245,158,11,0.14)]",
         className,
       )}
     >

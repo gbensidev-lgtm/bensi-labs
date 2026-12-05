@@ -27,14 +27,14 @@ export function HeroScene3D({ mouse, animate }: HeroScene3DProps) {
           angle={0.45}
           penumbra={0.8}
           intensity={18}
-          color="#2563EB"
+          color="#F59E0B"
         />
         <spotLight
           position={[-5, -2, 4]}
           angle={0.5}
           penumbra={1}
           intensity={10}
-          color="#7C3AED"
+          color="#EA580C"
         />
         <pointLight position={[0, 0, 3]} intensity={4} color="#EDEDED" />
         <Environment preset="city" environmentIntensity={0.45} />
